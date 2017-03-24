@@ -1,5 +1,3 @@
-# Contrail Devstack Single Node
-
 Make sure git is installed. Then create a new user stack.
 Run the following commands as root user
 
