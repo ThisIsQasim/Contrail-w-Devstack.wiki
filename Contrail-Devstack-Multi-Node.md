@@ -58,7 +58,7 @@ Run
     ./unstack.sh
     ./stack .sh
 
-## # Compute Node
+## Compute Node
 
 Create a file named local.conf with the contents of this [file](https://github.com/ThisIsQasim/Contrail-w-Devstack/blob/master/MultiNode/compute.conf). Change the IP and interface to your controller and compute hosts accordingly. 
 
