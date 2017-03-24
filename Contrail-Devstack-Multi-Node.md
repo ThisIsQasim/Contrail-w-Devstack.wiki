@@ -17,7 +17,7 @@ Next clone the devstack repo
     cd devstack
     git checkout stable/mitaka
 
-#Controller Node
+## Controller Node
 
 Create a file named local.conf with the contents of this [file](https://github.com/ThisIsQasim/Contrail-w-Devstack/blob/master/MultiNode/controller.conf). Change the IP and interface to your IP and primary interface. 
 
@@ -58,7 +58,7 @@ Run
     ./unstack.sh
     ./stack .sh
 
-#Compute Node
+## # Compute Node
 
 Create a file named local.conf with the contents of this [file](https://github.com/ThisIsQasim/Contrail-w-Devstack/blob/master/MultiNode/compute.conf). Change the IP and interface to your IP and primary interface. 
 
@@ -68,7 +68,7 @@ Then run
     
     ./stack.sh
 
-./stack.sh will run into the some error. Open local.conf and edit line 22 & 23.
+./stack.sh will run into some error. Open local.conf and uncomment line 22 & 23.
 
     disable_service disco api-srv schema svc-mon control collector analytic-api query-engine dns named ui-webs ui-jobs
     enable_service vrouter
