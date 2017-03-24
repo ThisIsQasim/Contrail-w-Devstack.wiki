@@ -18,7 +18,7 @@ Next clone the devstack repo
     cd devstack
     git checkout stable/mitaka
 
-create a file named local.conf and paste the contents of this [file](https://github.com/ThisIsQasim/Contrail-w-Devstack/blob/master/local.conf). Change the IP and interface to your IP and primary interface. Then run 
+create a file named local.conf with the contents of this [file](https://github.com/ThisIsQasim/Contrail-w-Devstack/blob/master/local.conf). Change the IP and interface to your IP and primary interface. Then run 
     
     ./stack.sh
 
