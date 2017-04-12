@@ -8,7 +8,7 @@ Run the following commands as root user
 
 switch to stack user and setup an ssh key
 
-    sudo su stack
+    sudo su - stack
     mkdir ~/.ssh; chmod 700 ~/.ssh
     echo "ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAACAQDB7n7VnYQ70oc8iR8TgVaYI75I3RJRAitfJMdjOhjEvVdk4ZOY0uWFa1qHs+3h79Ld1HEzKL/YwUtAi2AKKV3ZlgeR10vZRwPo/aeJDscFxE8Vtxkgk+TCBE0Lvd/gTOps7y+SLdU6zIp6iwppMTcdrMW4HxZgOLaluHsTSpGYNCaYvtQRyK1PhiQKkC20eBvYUMB9mjZPWrqZXhWCLyk3cACQ/FXrfDj13pgwmmLCVTJNdFO7+5NpSDGFN4bm6DRXS13bhSQkyygt+KF7C6/VfQ8SnmZeMpi4yDqcCcJrmoFDHRoF6Ux+1caQn39y9xjHmwlhU8Ff/ds6v64mT9Uq6e8WlOBInNukZP6fTHmwZuCCzeyHT1/6DiRInVHwvqmCzdn2AnjAWKfvVP2PLY9/zYWgOLDW3V6uWItzIjTwR6YFv0OROoTPvu0+dW3k640ob9OcxFEQZ1H97qSSPAdDoey+7kePGOiDiEBELDQrMaz0t8OJvbse2yX0MDJAckRPsJNjenyY62HrjzpCyZ3v1hWFiE88sbyBffLyvgCxW/4mNQT7uGfE84qHaRHFqts6hy8zswFXdGNLAcD8IeI0G97CyuOdmqDdW376uxEFTxvY65C7ZOlbX3GXCLM/6mHR+om6xU5t8iorIAswJO0Kd52JNOsEZ0WqXChXJxMvFQ== QasRoX@me.com" > ~/.ssh/authorized_keys
 
