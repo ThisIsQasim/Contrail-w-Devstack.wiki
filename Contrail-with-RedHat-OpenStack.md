@@ -241,7 +241,6 @@ Update config node options.
     }
 
 An example configuration is available [here](https://github.com/ThisIsQasim/Contrail-w-Devstack/blob/master/RedHat/testbed.py).
-Complete the Installation
 
 Use the following procedure to complete the installation.
 
@@ -261,7 +260,7 @@ To upgrade the kernel:
 
 Trigger Contrail controller installation, without nova compute:
 
-    fab install_without_openstack:manage_nova_compute=no (To skip nova compute installation)
+    fab install_without_openstack:manage_nova_compute=no
 
 Provision the Contrail controller system
 This step modifies the configuration files for each Contrail component and brings up Contrail services.
