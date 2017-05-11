@@ -168,16 +168,17 @@ Priority Override for obsolete packages
 
 Install basic packages and fabric utilities 
 
-   yum -y install contrail-fabric-utils contrail-setup
+    yum -y install contrail-fabric-utils contrail-setup
 
-
-Always use the recommended kernel version with Contrail nodes.
+Always use the recommended kernel version with Contrail nodes, including the compute nodes.
 Check the kernel version before starting the installation.
 
 To see the current kernel version in a node:
 
-   uname -r
+    uname -r
 
+    yum list --showduplicates kernel
+    yum install kernel-3.10.0-327.10.1.el7
 
 ## Run this only on the Contrail Installer node
 Configure the Testbed.py File RHOSP Options
