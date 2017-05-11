@@ -209,7 +209,7 @@ In environments where Keystone is deployed outside of Contrail provisioning scri
         'neutron_password' : '$123GHI', # Password of networking service, can be found in nova.conf 
         'service_tenant  ' : 'service',    # Tenant name of services like nova, neutron, glance...etc.
         'admin_tenant'    : 'admin',      # Tenant name of admin user
-        'region_name'     : 'RegionOne',  # OpenStack region to use. Default is RegionOne
+        'region_name'     : 'regionOne',  # OpenStack region to use. Default is regionOne (with a small 'r')
         'insecure'        : 'False',      # Insecure option set for Keystone. Default is False
         'manage_neutron'  : 'no',         # Configure neutron user/role in keystone server. Default = 'yes' 
     }
