@@ -269,5 +269,6 @@ Provision Contrail controller, without nova compute:
 
     fab setup_without_openstack:manage_nova_compute=no
 
+After successful install the analytics node may fail with redis errors. You'll have to disable protected mode in /etc/redis.conf
 Do not install additional services or packages in the node.
 Services such as OVS from RHOSP are not compatible with Contrail services. Additionally, installing unnecessary packages in the Contrail nodes may lead to dependency failures. As an example, some OpenStack packages have different dependencies than those of Contrail. Install only required services and packages in the Contrail nodes.
